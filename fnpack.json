@@ -348,15 +348,15 @@
       "is_docker": false,
       "service_port": "21678",
       "releases": {
-        "2.44.33": {
-          "changelog": "Sub-Store 2.44.33：官方前后端正式产物原生封装；默认 /path，依赖飞牛 Node.js 24，升级保留数据。尚未完成 fnOS 真机安装、升级回归。",
+        "2.44.35": {
+          "changelog": "Sub-Store 2.44.35：官方前后端正式产物原生封装；默认 /path，依赖飞牛 Node.js 24，升级保留数据。尚未完成 fnOS 真机安装、升级回归。",
           "updated_at": "2026-11-28T21:41:32Z",
           "service_port": "21678",
           "packages": {
             "x86": {
-              "download_url": "https://github.com/cmbya/FnDepot/releases/download/2026.11.29/Sub-Store-2.44.33-all.fpk",
-              "sha256": "5a1674848408cf6df73f4fe21291673d892f166572abb744e0e30bd884205e88",
-              "size": 3575050,
+              "download_url": "https://github.com/cmbya/FnDepot/releases/download/2026.11.29/Sub-Store-2.44.35-all.fpk",
+              "sha256": "0671c1ab267cb73130bd21971dd0a536938350819ebec6039df1c9c60df4ff49",
+              "size": 3574826,
               "updated_at": "2026-11-28T21:41:32Z",
               "run_as": "package",
               "install_type": "",
