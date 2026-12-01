@@ -68,16 +68,16 @@
       "is_docker": false,
       "service_port": "",
       "releases": {
-        "8.1.8": {
-          "changelog": "CLIProxyAPI 8.1.8 fnOS x86_64 原生版，由 cmbya/fnos-buildbot 自动构建。",
-          "updated_at": "2026-11-27T22:39:42Z",
+        "8.1.9": {
+          "changelog": "CLIProxyAPI 8.1.9 fnOS x86_64 原生版，由 cmbya/fnos-buildbot 自动构建。",
+          "updated_at": "2026-12-01T04:49:05Z",
           "service_port": "",
           "packages": {
             "x86": {
-              "download_url": "https://github.com/cmbya/FnDepot/releases/download/2026.11.28/CLIProxyAPI_8.1.8_fnOS_x86.fpk",
-              "sha256": "e270a24551b95ad1d269b5d7b2211ed602333eba4043ec83851fce02ea1b753c",
-              "size": 27040707,
-              "updated_at": "2026-11-27T22:39:42Z",
+              "download_url": "https://github.com/cmbya/FnDepot/releases/download/2026.12.01/CLIProxyAPI_8.1.9_fnOS_x86.fpk",
+              "sha256": "d03d004619d0044727b35ffb38fa05b6835ef829ed68d55a76963afb2aa47a67",
+              "size": 28046854,
+              "updated_at": "2026-12-01T04:49:05Z",
               "run_as": "package",
               "install_type": "",
               "is_docker": false,
@@ -108,16 +108,16 @@
       "is_docker": false,
       "service_port": "8770",
       "releases": {
-        "0.8.32": {
-          "changelog": "Ekko Studio 0.8.32：Actions 封装官方 npm 包，内置 Node 24，保留共享数据；尚未完成 fnOS 真机回归。",
-          "updated_at": "2026-11-25T23:03:50Z",
+        "0.8.33": {
+          "changelog": "Ekko Studio 0.8.33：Actions 封装官方 npm 包，内置 Node 24，保留共享数据；尚未完成 fnOS 真机回归。",
+          "updated_at": "2026-12-01T04:49:05Z",
           "service_port": "8770",
           "packages": {
             "x86": {
-              "download_url": "https://github.com/cmbya/FnDepot/releases/download/2026.11.26/Ekko-0.8.32-x86.fpk",
-              "sha256": "ea589af32144e03bb0e8fe953643c08692d4ee43656c622878a11ed69a844c0a",
-              "size": 177298865,
-              "updated_at": "2026-11-25T23:03:50Z",
+              "download_url": "https://github.com/cmbya/FnDepot/releases/download/2026.12.01/Ekko-0.8.33-x86.fpk",
+              "sha256": "2011f766c1b9105e43a6843f3684faa7ebe6cdbcdd697324a84daa5e3b2f1f1c",
+              "size": 181565943,
+              "updated_at": "2026-12-01T04:49:05Z",
               "run_as": "package",
               "install_type": "",
               "is_docker": false,
@@ -388,16 +388,16 @@
       "is_docker": false,
       "service_port": "8023",
       "releases": {
-        "0.5.2": {
-          "changelog": "TaoSync 0.5.2 fnOS x86_64 原生版，由 cmbya/fnos-buildbot 自动构建。",
-          "updated_at": "2026-11-28T21:41:32Z",
+        "0.5.3": {
+          "changelog": "TaoSync 0.5.3 fnOS x86_64 原生版，由 cmbya/fnos-buildbot 自动构建。",
+          "updated_at": "2026-12-01T04:49:05Z",
           "service_port": "8023",
           "packages": {
             "x86": {
-              "download_url": "https://github.com/cmbya/FnDepot/releases/download/2026.11.29/TaoSync_0.5.2_fnOS_x86.fpk",
-              "sha256": "16129d3bc1a711a70fc4358fde5900e787a8304058e65db3629454c73ace3ee9",
-              "size": 23702376,
-              "updated_at": "2026-11-28T21:41:32Z",
+              "download_url": "https://github.com/cmbya/FnDepot/releases/download/2026.12.01/TaoSync_0.5.3_fnOS_x86.fpk",
+              "sha256": "4f9856f0f09862ffc19df6fbb50bf056c6a22a2075a035bbaec5258b41fd1e0f",
+              "size": 23793350,
+              "updated_at": "2026-12-01T04:49:05Z",
               "run_as": "package",
               "install_type": "",
               "is_docker": false,

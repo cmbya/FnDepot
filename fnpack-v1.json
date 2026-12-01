@@ -17,7 +17,7 @@
   "cliproxyapi": {
     "display_name": "CLIProxyAPI",
     "platform": "x86",
-    "version": "8.1.8",
+    "version": "8.1.9",
     "desc": "CLIProxyAPI 的 fnOS x86 原生版，提供 OpenAI/Gemini/Claude 等兼容 API 与浏览器管理界面。",
     "labels": "原生,系统工具,AI工具,API代理",
     "distributor": "cmbya",
@@ -25,14 +25,14 @@
     "bug_report_url": "https://github.com/cmbya/FnDepot/issues",
     "install_type": "存储空间",
     "isdocker": "false",
-    "size": "26 MB",
-    "download_url": "https://github.com/cmbya/FnDepot/releases/download/2026.11.28/CLIProxyAPI_8.1.8_fnOS_x86.fpk",
-    "changelog": "CLIProxyAPI 8.1.8 fnOS x86_64 原生版，由 cmbya/fnos-buildbot 自动构建。"
+    "size": "27 MB",
+    "download_url": "https://github.com/cmbya/FnDepot/releases/download/2026.12.01/CLIProxyAPI_8.1.9_fnOS_x86.fpk",
+    "changelog": "CLIProxyAPI 8.1.9 fnOS x86_64 原生版，由 cmbya/fnos-buildbot 自动构建。"
   },
   "Ekko": {
     "display_name": "Ekko Studio",
     "platform": "x86",
-    "version": "0.8.32",
+    "version": "0.8.33",
     "desc": "多智能体统一工作台的 fnOS x86 原生版，内置 Node 24；Agent 按需安装。仅非商业用途，商业使用须另获上游许可。",
     "labels": "原生,系统工具,AI工具",
     "distributor": "cmbya",
@@ -40,9 +40,9 @@
     "bug_report_url": "https://github.com/cmbya/fnos-buildbot/issues",
     "install_type": "存储空间",
     "isdocker": "false",
-    "size": "169 MB",
-    "download_url": "https://github.com/cmbya/FnDepot/releases/download/2026.11.26/Ekko-0.8.32-x86.fpk",
-    "changelog": "Ekko Studio 0.8.32：Actions 封装官方 npm 包，内置 Node 24，保留共享数据；尚未完成 fnOS 真机回归。"
+    "size": "173 MB",
+    "download_url": "https://github.com/cmbya/FnDepot/releases/download/2026.12.01/Ekko-0.8.33-x86.fpk",
+    "changelog": "Ekko Studio 0.8.33：Actions 封装官方 npm 包，内置 Node 24，保留共享数据；尚未完成 fnOS 真机回归。"
   },
   "f2media": {
     "display_name": "F2Media",
@@ -137,7 +137,7 @@
   "taosync": {
     "display_name": "TaoSync",
     "platform": "x86",
-    "version": "0.5.2",
+    "version": "0.5.3",
     "desc": "文件同步工具的 fnOS x86 原生版。",
     "labels": "原生,系统工具,同步",
     "distributor": "cmbya",
@@ -146,8 +146,8 @@
     "install_type": "存储空间",
     "isdocker": "false",
     "size": "23 MB",
-    "download_url": "https://github.com/cmbya/FnDepot/releases/download/2026.11.29/TaoSync_0.5.2_fnOS_x86.fpk",
-    "changelog": "TaoSync 0.5.2 fnOS x86_64 原生版，由 cmbya/fnos-buildbot 自动构建。"
+    "download_url": "https://github.com/cmbya/FnDepot/releases/download/2026.12.01/TaoSync_0.5.3_fnOS_x86.fpk",
+    "changelog": "TaoSync 0.5.3 fnOS x86_64 原生版，由 cmbya/fnos-buildbot 自动构建。"
   },
   "ZJJX": {
     "display_name": "ZJJX",
