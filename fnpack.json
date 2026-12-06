@@ -68,15 +68,15 @@
       "is_docker": false,
       "service_port": "",
       "releases": {
-        "8.1.16": {
-          "changelog": "CLIProxyAPI 8.1.16 fnOS x86_64 原生版，由 cmbya/fnos-buildbot 自动构建。",
+        "8.1.17": {
+          "changelog": "CLIProxyAPI 8.1.17 fnOS x86_64 原生版，由 cmbya/fnos-buildbot 自动构建。",
           "updated_at": "2026-12-05T22:02:23Z",
           "service_port": "",
           "packages": {
             "x86": {
-              "download_url": "https://github.com/cmbya/FnDepot/releases/download/2026.12.06/CLIProxyAPI_8.1.16_fnOS_x86.fpk",
-              "sha256": "2fc1c2c87a6fe42d690a66ed3f85134035757504f88f5bb3f56048b232e48423",
-              "size": 28536243,
+              "download_url": "https://github.com/cmbya/FnDepot/releases/download/2026.12.06/CLIProxyAPI_8.1.17_fnOS_x86.fpk",
+              "sha256": "3ec67be84a37a6c9583b1eb00e9e1929caf3f8b9820f0204d7f2a7d6934b6369",
+              "size": 28636726,
               "updated_at": "2026-12-05T22:02:23Z",
               "run_as": "package",
               "install_type": "",
@@ -348,16 +348,16 @@
       "is_docker": false,
       "service_port": "21678",
       "releases": {
-        "2.44.40": {
-          "changelog": "Sub-Store 2.44.40：官方前后端正式产物原生封装；默认 /path，依赖飞牛 Node.js 24，升级保留数据。尚未完成 fnOS 真机安装、升级回归。",
-          "updated_at": "2026-12-04T21:57:49Z",
+        "2.44.41": {
+          "changelog": "Sub-Store 2.44.41：官方前后端正式产物原生封装；默认 /path，依赖飞牛 Node.js 24，升级保留数据。尚未完成 fnOS 真机安装、升级回归。",
+          "updated_at": "2026-12-05T22:02:23Z",
           "service_port": "21678",
           "packages": {
             "x86": {
-              "download_url": "https://github.com/cmbya/FnDepot/releases/download/2026.12.05/Sub-Store-2.44.40-all.fpk",
-              "sha256": "37ac915c7fa8e4082ad72fd10c7f1ae63ed20b6884e7edefb09cb1e7ae5a5e62",
-              "size": 3575341,
-              "updated_at": "2026-12-04T21:57:49Z",
+              "download_url": "https://github.com/cmbya/FnDepot/releases/download/2026.12.06/Sub-Store-2.44.41-all.fpk",
+              "sha256": "f4e0df82b7915c3340ab60071516f58c4d167df4d20308d7bf416eccaf65f63c",
+              "size": 3575225,
+              "updated_at": "2026-12-05T22:02:23Z",
               "run_as": "package",
               "install_type": "",
               "is_docker": false,
