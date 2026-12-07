@@ -228,16 +228,16 @@
       "is_docker": false,
       "service_port": "8081",
       "releases": {
-        "2026.11.24": {
-          "changelog": "MeTube 2026.11.24：固定上游 tag/SHA 源码构建，内置 Python 3.14、WebUI、锁定依赖及媒体工具，离线安装升级；尚未完成真机和真实站点下载回归。",
-          "updated_at": "2026-11-24T01:49:14Z",
+        "2026.12.07": {
+          "changelog": "MeTube 2026.12.07：固定上游 tag/SHA 源码构建，内置 Python 3.14、WebUI、锁定依赖及媒体工具，离线安装升级；尚未完成真机和真实站点下载回归。",
+          "updated_at": "2026-12-07T11:28:24Z",
           "service_port": "8081",
           "packages": {
             "x86": {
-              "download_url": "https://github.com/cmbya/FnDepot/releases/download/2026.11.24/MeTube_2026.11.24_fnOS_x86.fpk",
-              "sha256": "b41de458670fa19c30d22813a9b419ced08ac048417bab05b20e7a7d0038fe13",
-              "size": 301865180,
-              "updated_at": "2026-11-24T01:49:14Z",
+              "download_url": "https://github.com/cmbya/FnDepot/releases/download/2026.12.07/MeTube_2026.12.07_fnOS_x86.fpk",
+              "sha256": "67dba34703e9b66865e722809b3e61a4525f02f54942a89125c277d207942656",
+              "size": 301876490,
+              "updated_at": "2026-12-07T11:28:24Z",
               "run_as": "package",
               "install_type": "",
               "is_docker": false,
