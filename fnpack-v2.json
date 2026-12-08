@@ -68,16 +68,16 @@
       "is_docker": false,
       "service_port": "",
       "releases": {
-        "8.1.17": {
-          "changelog": "CLIProxyAPI 8.1.17 fnOS x86_64 原生版，由 cmbya/fnos-buildbot 自动构建。",
-          "updated_at": "2026-12-05T22:02:23Z",
+        "8.1.18": {
+          "changelog": "CLIProxyAPI 8.1.18 fnOS x86_64 原生版，由 cmbya/fnos-buildbot 自动构建。",
+          "updated_at": "2026-12-08T03:29:10Z",
           "service_port": "",
           "packages": {
             "x86": {
-              "download_url": "https://github.com/cmbya/FnDepot/releases/download/2026.12.06/CLIProxyAPI_8.1.17_fnOS_x86.fpk",
-              "sha256": "3ec67be84a37a6c9583b1eb00e9e1929caf3f8b9820f0204d7f2a7d6934b6369",
-              "size": 28636726,
-              "updated_at": "2026-12-05T22:02:23Z",
+              "download_url": "https://github.com/cmbya/FnDepot/releases/download/2026.12.08/CLIProxyAPI_8.1.18_fnOS_x86.fpk",
+              "sha256": "6ad24832719092133ea812a831eeabee98b383b362fe8def88721aee7b30e1d7",
+              "size": 28693457,
+              "updated_at": "2026-12-08T03:29:10Z",
               "run_as": "package",
               "install_type": "",
               "is_docker": false,
@@ -348,16 +348,16 @@
       "is_docker": false,
       "service_port": "21678",
       "releases": {
-        "2.44.41": {
-          "changelog": "Sub-Store 2.44.41：官方前后端正式产物原生封装；默认 /path，依赖飞牛 Node.js 24，升级保留数据。尚未完成 fnOS 真机安装、升级回归。",
-          "updated_at": "2026-12-05T22:02:23Z",
+        "2.44.43": {
+          "changelog": "Sub-Store 2.44.43：官方前后端正式产物原生封装；默认 /path，依赖飞牛 Node.js 24，升级保留数据。尚未完成 fnOS 真机安装、升级回归。",
+          "updated_at": "2026-12-08T03:29:10Z",
           "service_port": "21678",
           "packages": {
             "x86": {
-              "download_url": "https://github.com/cmbya/FnDepot/releases/download/2026.12.06/Sub-Store-2.44.41-all.fpk",
-              "sha256": "f4e0df82b7915c3340ab60071516f58c4d167df4d20308d7bf416eccaf65f63c",
-              "size": 3575225,
-              "updated_at": "2026-12-05T22:02:23Z",
+              "download_url": "https://github.com/cmbya/FnDepot/releases/download/2026.12.08/Sub-Store-2.44.43-all.fpk",
+              "sha256": "e0036969f39afbe111e8bfeff0dc61d03e8c00c5de257b5fd9e87d98b4d70ba3",
+              "size": 3576383,
+              "updated_at": "2026-12-08T03:29:10Z",
               "run_as": "package",
               "install_type": "",
               "is_docker": false,
@@ -388,16 +388,16 @@
       "is_docker": false,
       "service_port": "8023",
       "releases": {
-        "0.5.4": {
-          "changelog": "TaoSync 0.5.4 fnOS x86_64 原生版，由 cmbya/fnos-buildbot 自动构建。",
-          "updated_at": "2026-12-02T12:35:35Z",
+        "0.5.5": {
+          "changelog": "TaoSync 0.5.5 fnOS x86_64 原生版，由 cmbya/fnos-buildbot 自动构建。",
+          "updated_at": "2026-12-08T03:29:10Z",
           "service_port": "8023",
           "packages": {
             "x86": {
-              "download_url": "https://github.com/cmbya/FnDepot/releases/download/2026.12.02/TaoSync_0.5.4_fnOS_x86.fpk",
-              "sha256": "320f75249e17ecef26f09889447ec4d55df71a5979d51276f1f3676ea1f1e4c7",
-              "size": 23812900,
-              "updated_at": "2026-12-02T12:35:35Z",
+              "download_url": "https://github.com/cmbya/FnDepot/releases/download/2026.12.08/TaoSync_0.5.5_fnOS_x86.fpk",
+              "sha256": "1fd5ebcab28764a7fa268591d8fd48b92a3386b7774f4ccf1b876a224867c13b",
+              "size": 23852983,
+              "updated_at": "2026-12-08T03:29:10Z",
               "run_as": "package",
               "install_type": "",
               "is_docker": false,

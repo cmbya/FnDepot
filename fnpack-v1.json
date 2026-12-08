@@ -17,7 +17,7 @@
   "cliproxyapi": {
     "display_name": "CLIProxyAPI",
     "platform": "x86",
-    "version": "8.1.17",
+    "version": "8.1.18",
     "desc": "CLIProxyAPI 的 fnOS x86 原生版，提供 OpenAI/Gemini/Claude 等兼容 API 与浏览器管理界面。",
     "labels": "原生,系统工具,AI工具,API代理",
     "distributor": "cmbya",
@@ -26,8 +26,8 @@
     "install_type": "存储空间",
     "isdocker": "false",
     "size": "27 MB",
-    "download_url": "https://github.com/cmbya/FnDepot/releases/download/2026.12.06/CLIProxyAPI_8.1.17_fnOS_x86.fpk",
-    "changelog": "CLIProxyAPI 8.1.17 fnOS x86_64 原生版，由 cmbya/fnos-buildbot 自动构建。"
+    "download_url": "https://github.com/cmbya/FnDepot/releases/download/2026.12.08/CLIProxyAPI_8.1.18_fnOS_x86.fpk",
+    "changelog": "CLIProxyAPI 8.1.18 fnOS x86_64 原生版，由 cmbya/fnos-buildbot 自动构建。"
   },
   "Ekko": {
     "display_name": "Ekko Studio",
@@ -122,7 +122,7 @@
   "Sub-Store": {
     "display_name": "Sub-Store",
     "platform": "x86",
-    "version": "2.44.41",
+    "version": "2.44.43",
     "desc": "高级订阅管理器的 fnOS 原生版，依赖 Node.js 24，前后端内置；默认端口 21678，无额外登录层，仅建议可信网络使用。",
     "labels": "原生,生活服务,订阅管理",
     "distributor": "cmbya",
@@ -131,13 +131,13 @@
     "install_type": "存储空间",
     "isdocker": "false",
     "size": "3.4 MB",
-    "download_url": "https://github.com/cmbya/FnDepot/releases/download/2026.12.06/Sub-Store-2.44.41-all.fpk",
-    "changelog": "Sub-Store 2.44.41：官方前后端正式产物原生封装；默认 /path，依赖飞牛 Node.js 24，升级保留数据。尚未完成 fnOS 真机安装、升级回归。"
+    "download_url": "https://github.com/cmbya/FnDepot/releases/download/2026.12.08/Sub-Store-2.44.43-all.fpk",
+    "changelog": "Sub-Store 2.44.43：官方前后端正式产物原生封装；默认 /path，依赖飞牛 Node.js 24，升级保留数据。尚未完成 fnOS 真机安装、升级回归。"
   },
   "taosync": {
     "display_name": "TaoSync",
     "platform": "x86",
-    "version": "0.5.4",
+    "version": "0.5.5",
     "desc": "文件同步工具的 fnOS x86 原生版。",
     "labels": "原生,系统工具,同步",
     "distributor": "cmbya",
@@ -146,8 +146,8 @@
     "install_type": "存储空间",
     "isdocker": "false",
     "size": "23 MB",
-    "download_url": "https://github.com/cmbya/FnDepot/releases/download/2026.12.02/TaoSync_0.5.4_fnOS_x86.fpk",
-    "changelog": "TaoSync 0.5.4 fnOS x86_64 原生版，由 cmbya/fnos-buildbot 自动构建。"
+    "download_url": "https://github.com/cmbya/FnDepot/releases/download/2026.12.08/TaoSync_0.5.5_fnOS_x86.fpk",
+    "changelog": "TaoSync 0.5.5 fnOS x86_64 原生版，由 cmbya/fnos-buildbot 自动构建。"
   },
   "ZJJX": {
     "display_name": "ZJJX",
