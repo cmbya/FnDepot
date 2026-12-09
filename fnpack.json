@@ -228,16 +228,16 @@
       "is_docker": false,
       "service_port": "8081",
       "releases": {
-        "2026.12.07": {
-          "changelog": "MeTube 2026.12.07：固定上游 tag/SHA 源码构建，内置 Python 3.14、WebUI、锁定依赖及媒体工具，离线安装升级；尚未完成真机和真实站点下载回归。",
-          "updated_at": "2026-12-07T11:28:24Z",
+        "2026.12.08": {
+          "changelog": "MeTube 2026.12.08：固定上游 tag/SHA 源码构建，内置 Python 3.14、WebUI、锁定依赖及媒体工具，离线安装升级；尚未完成真机和真实站点下载回归。",
+          "updated_at": "2026-12-09T00:41:53Z",
           "service_port": "8081",
           "packages": {
             "x86": {
-              "download_url": "https://github.com/cmbya/FnDepot/releases/download/2026.12.07/MeTube_2026.12.07_fnOS_x86.fpk",
-              "sha256": "67dba34703e9b66865e722809b3e61a4525f02f54942a89125c277d207942656",
-              "size": 301876490,
-              "updated_at": "2026-12-07T11:28:24Z",
+              "download_url": "https://github.com/cmbya/FnDepot/releases/download/2026.12.09/MeTube_2026.12.08_fnOS_x86.fpk",
+              "sha256": "b920811b5f421b64d58b063ddfd68a9e4fc07c58fec880afb664165b51416c7b",
+              "size": 301882584,
+              "updated_at": "2026-12-09T00:41:53Z",
               "run_as": "package",
               "install_type": "",
               "is_docker": false,
@@ -348,16 +348,16 @@
       "is_docker": false,
       "service_port": "21678",
       "releases": {
-        "2.44.43": {
-          "changelog": "Sub-Store 2.44.43：官方前后端正式产物原生封装；默认 /path，依赖飞牛 Node.js 24，升级保留数据。尚未完成 fnOS 真机安装、升级回归。",
-          "updated_at": "2026-12-08T03:29:10Z",
+        "2.44.45": {
+          "changelog": "Sub-Store 2.44.45：官方前后端正式产物原生封装；默认 /path，依赖飞牛 Node.js 24，升级保留数据。尚未完成 fnOS 真机安装、升级回归。",
+          "updated_at": "2026-12-09T00:41:53Z",
           "service_port": "21678",
           "packages": {
             "x86": {
-              "download_url": "https://github.com/cmbya/FnDepot/releases/download/2026.12.08/Sub-Store-2.44.43-all.fpk",
-              "sha256": "e0036969f39afbe111e8bfeff0dc61d03e8c00c5de257b5fd9e87d98b4d70ba3",
-              "size": 3576383,
-              "updated_at": "2026-12-08T03:29:10Z",
+              "download_url": "https://github.com/cmbya/FnDepot/releases/download/2026.12.09/Sub-Store-2.44.45-all.fpk",
+              "sha256": "d7e6abbf5b7866b24cc9a4a0666f668ef39e3f40611fb2b5fb4dfae9b6ab1847",
+              "size": 3582981,
+              "updated_at": "2026-12-09T00:41:53Z",
               "run_as": "package",
               "install_type": "",
               "is_docker": false,
