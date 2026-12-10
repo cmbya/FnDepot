@@ -68,16 +68,16 @@
       "is_docker": false,
       "service_port": "",
       "releases": {
-        "8.1.19": {
-          "changelog": "CLIProxyAPI 8.1.19 fnOS x86_64 原生版，由 cmbya/fnos-buildbot 自动构建。",
-          "updated_at": "2026-12-09T00:41:53Z",
+        "8.1.20": {
+          "changelog": "CLIProxyAPI 8.1.20 fnOS x86_64 原生版，由 cmbya/fnos-buildbot 自动构建。",
+          "updated_at": "2026-12-10T16:47:28Z",
           "service_port": "",
           "packages": {
             "x86": {
-              "download_url": "https://github.com/cmbya/FnDepot/releases/download/2026.12.09/CLIProxyAPI_8.1.19_fnOS_x86.fpk",
-              "sha256": "3afd2f8d95c873700ce79e34a1ad171f3aa8c3c76d9c6374ca930c13c7bc4214",
-              "size": 28727824,
-              "updated_at": "2026-12-09T00:41:53Z",
+              "download_url": "https://github.com/cmbya/FnDepot/releases/download/2026.12.11/CLIProxyAPI_8.1.20_fnOS_x86.fpk",
+              "sha256": "d3c2853cc1aab44116725827e88263070c96643a833884edd64df3149bf78a52",
+              "size": 28873701,
+              "updated_at": "2026-12-10T16:47:28Z",
               "run_as": "package",
               "install_type": "",
               "is_docker": false,
@@ -348,16 +348,16 @@
       "is_docker": false,
       "service_port": "21678",
       "releases": {
-        "2.44.46": {
-          "changelog": "Sub-Store 2.44.46：官方前后端正式产物原生封装；默认 /path，依赖飞牛 Node.js 24，升级保留数据。尚未完成 fnOS 真机安装、升级回归。",
-          "updated_at": "2026-12-09T00:41:53Z",
+        "2.44.49": {
+          "changelog": "Sub-Store 2.44.49：官方前后端正式产物原生封装；默认 /path，依赖飞牛 Node.js 24，升级保留数据。尚未完成 fnOS 真机安装、升级回归。",
+          "updated_at": "2026-12-10T16:47:28Z",
           "service_port": "21678",
           "packages": {
             "x86": {
-              "download_url": "https://github.com/cmbya/FnDepot/releases/download/2026.12.09/Sub-Store-2.44.46-all.fpk",
-              "sha256": "ea4549e18d2e3aa39d9da9197fc364829cd3a9c5ed8127420dca46607a28c0ec",
-              "size": 3583286,
-              "updated_at": "2026-12-09T00:41:53Z",
+              "download_url": "https://github.com/cmbya/FnDepot/releases/download/2026.12.11/Sub-Store-2.44.49-all.fpk",
+              "sha256": "7ec98faac756baf4dd06eb60fcc183c07c9584f2884395ab728ed90c44938379",
+              "size": 3582716,
+              "updated_at": "2026-12-10T16:47:28Z",
               "run_as": "package",
               "install_type": "",
               "is_docker": false,
