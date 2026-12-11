@@ -68,16 +68,16 @@
       "is_docker": false,
       "service_port": "",
       "releases": {
-        "8.1.20": {
-          "changelog": "CLIProxyAPI 8.1.20 fnOS x86_64 原生版，由 cmbya/fnos-buildbot 自动构建。",
-          "updated_at": "2026-12-10T16:47:28Z",
+        "8.1.21": {
+          "changelog": "CLIProxyAPI 8.1.21 fnOS x86_64 原生版，由 cmbya/fnos-buildbot 自动构建。",
+          "updated_at": "2026-12-11T18:11:26Z",
           "service_port": "",
           "packages": {
             "x86": {
-              "download_url": "https://github.com/cmbya/FnDepot/releases/download/2026.12.11/CLIProxyAPI_8.1.20_fnOS_x86.fpk",
-              "sha256": "d3c2853cc1aab44116725827e88263070c96643a833884edd64df3149bf78a52",
-              "size": 28873701,
-              "updated_at": "2026-12-10T16:47:28Z",
+              "download_url": "https://github.com/cmbya/FnDepot/releases/download/2026.12.12/CLIProxyAPI_8.1.21_fnOS_x86.fpk",
+              "sha256": "f1970bdb9f1af6ad134e250171ecca24988d6e9f7152f35b9e52c92c729fc84e",
+              "size": 29018348,
+              "updated_at": "2026-12-11T18:11:26Z",
               "run_as": "package",
               "install_type": "",
               "is_docker": false,
@@ -108,16 +108,16 @@
       "is_docker": false,
       "service_port": "8770",
       "releases": {
-        "0.8.40": {
-          "changelog": "Ekko Studio 0.8.40：Actions 封装官方 npm 包，内置 Node 24，保留共享数据；尚未完成 fnOS 真机回归。",
-          "updated_at": "2026-12-09T00:41:53Z",
+        "0.8.41": {
+          "changelog": "Ekko Studio 0.8.41：Actions 封装官方 npm 包，内置 Node 24，保留共享数据；尚未完成 fnOS 真机回归。",
+          "updated_at": "2026-12-11T18:11:26Z",
           "service_port": "8770",
           "packages": {
             "x86": {
-              "download_url": "https://github.com/cmbya/FnDepot/releases/download/2026.12.09/Ekko-0.8.40-x86.fpk",
-              "sha256": "db2fc35085483030ffc7395da26a9f4b8248f6557cc8e53f8b8d46121be77805",
-              "size": 177620251,
-              "updated_at": "2026-12-09T00:41:53Z",
+              "download_url": "https://github.com/cmbya/FnDepot/releases/download/2026.12.12/Ekko-0.8.41-x86.fpk",
+              "sha256": "6f51fdf005d39406273b158e4ca65daaaa4d0e2b5a2f880628730967ff02bf4f",
+              "size": 177654107,
+              "updated_at": "2026-12-11T18:11:26Z",
               "run_as": "package",
               "install_type": "",
               "is_docker": false,
@@ -228,16 +228,16 @@
       "is_docker": false,
       "service_port": "8081",
       "releases": {
-        "2026.12.08": {
-          "changelog": "MeTube 2026.12.08：固定上游 tag/SHA 源码构建，内置 Python 3.14、WebUI、锁定依赖及媒体工具，离线安装升级；尚未完成真机和真实站点下载回归。",
-          "updated_at": "2026-12-09T00:41:53Z",
+        "2026.12.11": {
+          "changelog": "MeTube 2026.12.11：固定上游 tag/SHA 源码构建，内置 Python 3.14、WebUI、锁定依赖及媒体工具，离线安装升级；尚未完成真机和真实站点下载回归。",
+          "updated_at": "2026-12-11T18:11:26Z",
           "service_port": "8081",
           "packages": {
             "x86": {
-              "download_url": "https://github.com/cmbya/FnDepot/releases/download/2026.12.09/MeTube_2026.12.08_fnOS_x86.fpk",
-              "sha256": "b920811b5f421b64d58b063ddfd68a9e4fc07c58fec880afb664165b51416c7b",
-              "size": 301882584,
-              "updated_at": "2026-12-09T00:41:53Z",
+              "download_url": "https://github.com/cmbya/FnDepot/releases/download/2026.12.12/MeTube_2026.12.11_fnOS_x86.fpk",
+              "sha256": "425ba0bd6424a1d0a29c3eda10a0051c8380c857898fd7671fe842c9437458ee",
+              "size": 301891773,
+              "updated_at": "2026-12-11T18:11:26Z",
               "run_as": "package",
               "install_type": "",
               "is_docker": false,
