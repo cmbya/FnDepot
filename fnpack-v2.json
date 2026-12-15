@@ -108,16 +108,16 @@
       "is_docker": false,
       "service_port": "8770",
       "releases": {
-        "0.8.44": {
-          "changelog": "Ekko Studio 0.8.44：Actions 封装官方 npm 包，内置 Node 24，保留共享数据；尚未完成 fnOS 真机回归。",
-          "updated_at": "2026-12-14T17:26:54Z",
+        "0.8.45": {
+          "changelog": "Ekko Studio 0.8.45：Actions 封装官方 npm 包，内置 Node 24，保留共享数据；尚未完成 fnOS 真机回归。",
+          "updated_at": "2026-12-15T21:44:29Z",
           "service_port": "8770",
           "packages": {
             "x86": {
-              "download_url": "https://github.com/cmbya/FnDepot/releases/download/2026.12.15/Ekko-0.8.44-x86.fpk",
-              "sha256": "13656a38007e4f348e1b39c0bb3b617f34a3c103d6ac63ae74a1cfcf1acef97d",
-              "size": 177758461,
-              "updated_at": "2026-12-14T17:26:54Z",
+              "download_url": "https://github.com/cmbya/FnDepot/releases/download/2026.12.16/Ekko-0.8.45-x86.fpk",
+              "sha256": "b02b914e64bae7fb3753698108017a98b1dd0ea21d2dc405f8fce674eac61efc",
+              "size": 177731736,
+              "updated_at": "2026-12-15T21:44:29Z",
               "run_as": "package",
               "install_type": "",
               "is_docker": false,
@@ -348,16 +348,16 @@
       "is_docker": false,
       "service_port": "21678",
       "releases": {
-        "2.44.51": {
-          "changelog": "Sub-Store 2.44.51：官方前后端正式产物原生封装；默认 /path，依赖飞牛 Node.js 24，升级保留数据。尚未完成 fnOS 真机安装、升级回归。",
-          "updated_at": "2026-12-12T16:59:47Z",
+        "2.44.52": {
+          "changelog": "Sub-Store 2.44.52：官方前后端正式产物原生封装；默认 /path，依赖飞牛 Node.js 24，升级保留数据。尚未完成 fnOS 真机安装、升级回归。",
+          "updated_at": "2026-12-15T21:44:29Z",
           "service_port": "21678",
           "packages": {
             "x86": {
-              "download_url": "https://github.com/cmbya/FnDepot/releases/download/2026.12.13/Sub-Store-2.44.51-all.fpk",
-              "sha256": "905e99979924079088a57a2984e193e77b282695e49426875998f89c489ba93f",
-              "size": 3582247,
-              "updated_at": "2026-12-12T16:59:47Z",
+              "download_url": "https://github.com/cmbya/FnDepot/releases/download/2026.12.16/Sub-Store-2.44.52-all.fpk",
+              "sha256": "5c4f1b1298d4f35b545bdacaeff401f8ec680fc46dcd723997448d8a78f05498",
+              "size": 3583694,
+              "updated_at": "2026-12-15T21:44:29Z",
               "run_as": "package",
               "install_type": "",
               "is_docker": false,
