@@ -428,16 +428,16 @@
       "is_docker": false,
       "service_port": "8023",
       "releases": {
-        "0.5.5": {
-          "changelog": "TaoSync 0.5.5 fnOS x86_64 原生版，由 cmbya/fnos-buildbot 自动构建。",
-          "updated_at": "2026-12-08T03:29:10Z",
+        "0.5.6": {
+          "changelog": "TaoSync 0.5.6 fnOS x86_64 原生版，由 cmbya/fnos-buildbot 自动构建。",
+          "updated_at": "2026-12-19T18:19:19Z",
           "service_port": "8023",
           "packages": {
             "x86": {
-              "download_url": "https://github.com/cmbya/FnDepot/releases/download/2026.12.08/TaoSync_0.5.5_fnOS_x86.fpk",
-              "sha256": "1fd5ebcab28764a7fa268591d8fd48b92a3386b7774f4ccf1b876a224867c13b",
-              "size": 23852983,
-              "updated_at": "2026-12-08T03:29:10Z",
+              "download_url": "https://github.com/cmbya/FnDepot/releases/download/2026.12.20/TaoSync_0.5.6_fnOS_x86.fpk",
+              "sha256": "3c7e5fc8327885418e935832b94b98c55390ee1d6440bb2fa66a466fb2d67635",
+              "size": 23943458,
+              "updated_at": "2026-12-19T18:19:19Z",
               "run_as": "package",
               "install_type": "",
               "is_docker": false,

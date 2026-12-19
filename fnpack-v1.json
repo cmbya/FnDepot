@@ -152,7 +152,7 @@
   "taosync": {
     "display_name": "TaoSync",
     "platform": "x86",
-    "version": "0.5.5",
+    "version": "0.5.6",
     "desc": "文件同步工具的 fnOS x86 原生版。",
     "labels": "原生,系统工具,同步",
     "distributor": "cmbya",
@@ -161,8 +161,8 @@
     "install_type": "存储空间",
     "isdocker": "false",
     "size": "23 MB",
-    "download_url": "https://github.com/cmbya/FnDepot/releases/download/2026.12.08/TaoSync_0.5.5_fnOS_x86.fpk",
-    "changelog": "TaoSync 0.5.5 fnOS x86_64 原生版，由 cmbya/fnos-buildbot 自动构建。"
+    "download_url": "https://github.com/cmbya/FnDepot/releases/download/2026.12.20/TaoSync_0.5.6_fnOS_x86.fpk",
+    "changelog": "TaoSync 0.5.6 fnOS x86_64 原生版，由 cmbya/fnos-buildbot 自动构建。"
   },
   "ZJJX": {
     "display_name": "ZJJX",
