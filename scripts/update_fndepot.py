@@ -1,11 +1,15 @@
 #!/usr/bin/env python3
 import hashlib
+import http.client
 from asset_selection import choose_versioned_asset
 import io
 import json
 import os
 import shutil
+import socket
 import tarfile
+import time
+import urllib.error
 import urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
@@ -30,18 +34,54 @@ def headers():
         h["Authorization"] = f"Bearer {TOKEN}"
     return h
 
-def request_json(url):
-    req = urllib.request.Request(url, headers=headers())
-    with urllib.request.urlopen(req, timeout=60) as r:
-        return json.load(r)
+def retry_delay(error, attempt):
+    delay = 2 ** attempt
+    if isinstance(error, urllib.error.HTTPError):
+        if error.code not in (408, 429, 500, 502, 503, 504):
+            return None
+        wait = (error.headers or {}).get("Retry-After")
+        if wait is not None:
+            # 不无视服务端的限流等待，也不让一次刷新长时间卡住。
+            if not wait.isascii() or not wait.isdecimal() or len(wait) > 3:
+                return None
+            delay = max(delay, int(wait))
+            if delay > 30:
+                return None
+        return delay
+    reason = error.reason if isinstance(error, urllib.error.URLError) else error
+    if isinstance(reason, socket.gaierror):
+        return delay if reason.errno == socket.EAI_AGAIN else None
+    if isinstance(reason, (ConnectionError, TimeoutError, http.client.IncompleteRead)):
+        return delay
+    return None
 
-def request_bytes(url):
+def read_with_retry(req, timeout, context, reader):
+    attempts = 4
+    for attempt in range(1, attempts + 1):
+        try:
+            with urllib.request.urlopen(req, timeout=timeout) as response:
+                return reader(response)
+        except (OSError, http.client.HTTPException) as error:
+            delay = retry_delay(error, attempt)
+            code = f" HTTP {error.code}" if isinstance(error, urllib.error.HTTPError) else ""
+            detail = f"{type(error).__name__}{code}"
+            if isinstance(error, urllib.error.HTTPError):
+                error.close()
+            if delay is None or attempt == attempts:
+                raise RuntimeError(f"{context} 失败（第 {attempt}/{attempts} 次）：{detail}") from error
+            print(f"{context} 第 {attempt}/{attempts} 次失败：{detail}；{delay} 秒后重试", flush=True)
+            time.sleep(delay)
+
+def request_json(url, context):
+    req = urllib.request.Request(url, headers=headers())
+    return read_with_retry(req, 60, context, json.load)
+
+def request_bytes(url, context):
     req = urllib.request.Request(
         url,
         headers={**headers(), "Accept": "application/octet-stream"},
     )
-    with urllib.request.urlopen(req, timeout=180) as r:
-        return r.read()
+    return read_with_retry(req, 180, context, lambda response: response.read())
 
 def parse_manifest(blob):
     with tarfile.open(fileobj=io.BytesIO(blob), mode="r:gz") as tf:
@@ -92,7 +132,8 @@ def release_time(release):
 def latest_non_draft_release(repo, release_tag=None, release_name_prefix=None,
                              asset_prefix=None):
     releases = request_json(
-        f"https://api.github.com/repos/{repo}/releases?per_page=100"
+        f"https://api.github.com/repos/{repo}/releases?per_page=100",
+        f"{repo} 查询 Releases",
     )
     releases = [r for r in releases if not r.get("draft", False)]
     if release_tag:
@@ -261,7 +302,9 @@ def main():
                 managed_names.append(fallback)
             continue
 
-        blob = request_bytes(asset["browser_download_url"])
+        context = f"{repo} {release.get('tag_name', '?')} 下载 {asset['name']}"
+        print(context, flush=True)
+        blob = request_bytes(asset["browser_download_url"], context)
         manifest, icon_bytes = parse_manifest(blob)
 
         appname = manifest.get("appname", "").strip()
