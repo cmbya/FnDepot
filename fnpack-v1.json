@@ -74,6 +74,21 @@
     "download_url": "https://github.com/cmbya/FnDepot/releases/download/2026.12.13/LitePan_1.0.0_fnOS_x86.fpk",
     "changelog": "LitePan 1.0.0：Actions 固定 tag/SHA 源码构建，前后端内置；保留 litepan 标识与数据路径。尚未完成真实设备安装、升级和 FUSE 挂载回归测试。"
   },
+  "mediaflow": {
+    "display_name": "MediaFlow",
+    "platform": "x86",
+    "version": "0.1.3",
+    "desc": "抖音、快手与 Instagram 媒体下载、归档和作者订阅的 fnOS x86 原生应用。",
+    "labels": "原生,影音娱乐,媒体归档,下载",
+    "distributor": "cmbya",
+    "distributor_url": "https://github.com/cmbya/MediaFlow",
+    "bug_report_url": "https://github.com/cmbya/MediaFlow/issues",
+    "install_type": "存储空间",
+    "isdocker": "false",
+    "size": "86 MB",
+    "download_url": "https://github.com/cmbya/MediaFlow/releases/download/v0.1.3/MediaFlow-0.1.3-x86.fpk",
+    "changelog": "**Full Changelog**: https://github.com/cmbya/MediaFlow/compare/v0.1.2...v0.1.3"
+  },
   "metube": {
     "display_name": "MeTube",
     "platform": "x86",

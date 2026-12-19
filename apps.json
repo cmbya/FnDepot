@@ -195,6 +195,20 @@
       "distributor": "cmbya",
       "bug_report_url": "https://github.com/cmbya/F2Media-fnOS/issues",
       "run_as": "package"
+    },
+    {
+      "repo": "cmbya/MediaFlow",
+      "asset_prefix": "MediaFlow-",
+      "display_name": "MediaFlow",
+      "desc": "抖音、快手与 Instagram 媒体下载、归档和作者订阅的 fnOS x86 原生应用。",
+      "categories": [
+        "影音娱乐"
+      ],
+      "labels": "原生,影音娱乐,媒体归档,下载",
+      "maintainer": "cmbya",
+      "maintainer_url": "https://github.com/cmbya",
+      "distributor": "cmbya",
+      "run_as": "package"
     }
   ]
 }

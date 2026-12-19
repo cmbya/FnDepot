@@ -207,6 +207,46 @@
         }
       }
     },
+    "mediaflow": {
+      "display_name": "MediaFlow",
+      "desc": "抖音、快手与 Instagram 媒体下载、归档和作者订阅的 fnOS x86 原生应用。",
+      "platform": [
+        "x86"
+      ],
+      "categories": [
+        "影音娱乐"
+      ],
+      "icon_url": "assets/icons/mediaflow.png",
+      "readme_url": "https://github.com/cmbya/MediaFlow",
+      "bug_report_url": "https://github.com/cmbya/MediaFlow/issues",
+      "maintainer": "cmbya",
+      "maintainer_url": "https://github.com/cmbya",
+      "distributor": "cmbya",
+      "distributor_url": "https://github.com/cmbya/MediaFlow",
+      "run_as": "package",
+      "install_type": "",
+      "is_docker": false,
+      "service_port": "18086",
+      "releases": {
+        "0.1.3": {
+          "changelog": "**Full Changelog**: https://github.com/cmbya/MediaFlow/compare/v0.1.2...v0.1.3",
+          "updated_at": "2026-12-15T08:11:57Z",
+          "service_port": "18086",
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/cmbya/MediaFlow/releases/download/v0.1.3/MediaFlow-0.1.3-x86.fpk",
+              "sha256": "4a2ba20795a8eea7b556bb68cf1b38f20b6495ba7034e0f64ee532961fdf8c3d",
+              "size": 89675932,
+              "updated_at": "2026-12-15T08:11:57Z",
+              "run_as": "package",
+              "install_type": "",
+              "is_docker": false,
+              "service_port": "18086"
+            }
+          }
+        }
+      }
+    },
     "metube": {
       "display_name": "MeTube",
       "desc": "在线视频下载工具的 fnOS x86 原生版，Actions 构建前后端并内置 Python、FFmpeg/FFprobe、Deno 与 POT provider。",
