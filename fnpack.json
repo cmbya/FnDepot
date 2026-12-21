@@ -68,16 +68,16 @@
       "is_docker": false,
       "service_port": "",
       "releases": {
-        "8.1.33": {
-          "changelog": "CLIProxyAPI 8.1.33 fnOS x86_64 原生版，由 cmbya/fnos-buildbot 自动构建。",
-          "updated_at": "2026-12-20T18:16:14Z",
+        "8.1.35": {
+          "changelog": "CLIProxyAPI 8.1.35 fnOS x86_64 原生版，由 cmbya/fnos-buildbot 自动构建。",
+          "updated_at": "2026-12-21T22:01:50Z",
           "service_port": "",
           "packages": {
             "x86": {
-              "download_url": "https://github.com/cmbya/FnDepot/releases/download/2026.12.21/CLIProxyAPI_8.1.33_fnOS_x86.fpk",
-              "sha256": "a2620605e404f1f6e2ae4f3548377ba29cfdd98d21b281cede8eec1ad9b20ddc",
-              "size": 30129009,
-              "updated_at": "2026-12-20T18:16:14Z",
+              "download_url": "https://github.com/cmbya/FnDepot/releases/download/2026.12.22/CLIProxyAPI_8.1.35_fnOS_x86.fpk",
+              "sha256": "fbb25a6b8131d174d9a2bff8e0bd3404875698d9040984282e291354f74ab5ca",
+              "size": 30234655,
+              "updated_at": "2026-12-21T22:01:50Z",
               "run_as": "package",
               "install_type": "",
               "is_docker": false,
