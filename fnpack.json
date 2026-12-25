@@ -68,16 +68,16 @@
       "is_docker": false,
       "service_port": "",
       "releases": {
-        "8.1.37": {
-          "changelog": "CLIProxyAPI 8.1.37 fnOS x86_64 原生版，由 cmbya/fnos-buildbot 自动构建。",
-          "updated_at": "2026-12-23T19:55:44Z",
+        "8.1.38": {
+          "changelog": "CLIProxyAPI 8.1.38 fnOS x86_64 原生版，由 cmbya/fnos-buildbot 自动构建。",
+          "updated_at": "2026-12-25T19:48:24Z",
           "service_port": "",
           "packages": {
             "x86": {
-              "download_url": "https://github.com/cmbya/FnDepot/releases/download/2026.12.24/CLIProxyAPI_8.1.37_fnOS_x86.fpk",
-              "sha256": "27297c422140dd3ee26c30239520637291edb17422579161fc2fee0d35a15157",
-              "size": 30279134,
-              "updated_at": "2026-12-23T19:55:44Z",
+              "download_url": "https://github.com/cmbya/FnDepot/releases/download/2026.12.26/CLIProxyAPI_8.1.38_fnOS_x86.fpk",
+              "sha256": "14b6ee8cac7b6be1cf1e360da68f00ecc7c60c56c6cf24de0605588ca32107f5",
+              "size": 30310629,
+              "updated_at": "2026-12-25T19:48:24Z",
               "run_as": "package",
               "install_type": "",
               "is_docker": false,
@@ -268,16 +268,16 @@
       "is_docker": false,
       "service_port": "8081",
       "releases": {
-        "2026.12.24": {
-          "changelog": "MeTube 2026.12.24：固定上游 tag/SHA 源码构建，内置 Python 3.14、WebUI、锁定依赖及媒体工具，离线安装升级；尚未完成真机和真实站点下载回归。",
-          "updated_at": "2026-12-24T19:58:48Z",
+        "2026.12.25": {
+          "changelog": "MeTube 2026.12.25：固定上游 tag/SHA 源码构建，内置 Python 3.14、WebUI、锁定依赖及媒体工具，离线安装升级；尚未完成真机和真实站点下载回归。",
+          "updated_at": "2026-12-25T19:48:24Z",
           "service_port": "8081",
           "packages": {
             "x86": {
-              "download_url": "https://github.com/cmbya/FnDepot/releases/download/2026.12.25/MeTube_2026.12.24_fnOS_x86.fpk",
-              "sha256": "62df17a010fb49c9050fd611a928ddbf0280bdb2351fa0b9ac2291ef56652bf4",
-              "size": 301884147,
-              "updated_at": "2026-12-24T19:58:48Z",
+              "download_url": "https://github.com/cmbya/FnDepot/releases/download/2026.12.26/MeTube_2026.12.25_fnOS_x86.fpk",
+              "sha256": "1c09eb53b801d58efa6e4018e4f7943bb35e10c24628826bf432513035a493f6",
+              "size": 301925326,
+              "updated_at": "2026-12-25T19:48:24Z",
               "run_as": "package",
               "install_type": "",
               "is_docker": false,
