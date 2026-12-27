@@ -68,16 +68,16 @@
       "is_docker": false,
       "service_port": "",
       "releases": {
-        "8.1.38": {
-          "changelog": "CLIProxyAPI 8.1.38 fnOS x86_64 原生版，由 cmbya/fnos-buildbot 自动构建。",
-          "updated_at": "2026-12-25T19:48:24Z",
+        "8.1.39": {
+          "changelog": "CLIProxyAPI 8.1.39 fnOS x86_64 原生版，由 cmbya/fnos-buildbot 自动构建。",
+          "updated_at": "2026-12-27T18:52:02Z",
           "service_port": "",
           "packages": {
             "x86": {
-              "download_url": "https://github.com/cmbya/FnDepot/releases/download/2026.12.26/CLIProxyAPI_8.1.38_fnOS_x86.fpk",
-              "sha256": "14b6ee8cac7b6be1cf1e360da68f00ecc7c60c56c6cf24de0605588ca32107f5",
-              "size": 30310629,
-              "updated_at": "2026-12-25T19:48:24Z",
+              "download_url": "https://github.com/cmbya/FnDepot/releases/download/2026.12.28/CLIProxyAPI_8.1.39_fnOS_x86.fpk",
+              "sha256": "60a7825b2c3488c4f8e719bf8e43ec597bc35607bb10018ff711c01c58dd134a",
+              "size": 30347158,
+              "updated_at": "2026-12-27T18:52:02Z",
               "run_as": "package",
               "install_type": "",
               "is_docker": false,
@@ -188,16 +188,16 @@
       "is_docker": false,
       "service_port": "5211",
       "releases": {
-        "1.0.0": {
-          "changelog": "LitePan 1.0.0：Actions 固定 tag/SHA 源码构建，前后端内置；保留 litepan 标识与数据路径。尚未完成真实设备安装、升级和 FUSE 挂载回归测试。",
-          "updated_at": "2026-12-12T16:59:47Z",
+        "1.1.0": {
+          "changelog": "LitePan 1.1.0：Actions 固定 tag/SHA 源码构建，前后端内置；保留 litepan 标识与数据路径。尚未完成真实设备安装、升级和 FUSE 挂载回归测试。",
+          "updated_at": "2026-12-27T18:52:02Z",
           "service_port": "5211",
           "packages": {
             "x86": {
-              "download_url": "https://github.com/cmbya/FnDepot/releases/download/2026.12.13/LitePan_1.0.0_fnOS_x86.fpk",
-              "sha256": "84ce28a1b4049d84e642e6a052ec2a08ba4575a44240d951f957ce25480a75cb",
-              "size": 17534954,
-              "updated_at": "2026-12-12T16:59:47Z",
+              "download_url": "https://github.com/cmbya/FnDepot/releases/download/2026.12.28/LitePan_1.1.0_fnOS_x86.fpk",
+              "sha256": "d2adfaf42f60e9d0d7ad3dce073c1b1f3f9641d09ab91d4c0cc7f4bb154916c8",
+              "size": 17516946,
+              "updated_at": "2026-12-27T18:52:02Z",
               "run_as": "root",
               "install_type": "",
               "is_docker": false,
