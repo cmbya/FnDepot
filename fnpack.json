@@ -68,16 +68,16 @@
       "is_docker": false,
       "service_port": "",
       "releases": {
-        "8.1.39": {
-          "changelog": "CLIProxyAPI 8.1.39 fnOS x86_64 原生版，由 cmbya/fnos-buildbot 自动构建。",
-          "updated_at": "2026-12-27T18:52:02Z",
+        "8.1.40": {
+          "changelog": "CLIProxyAPI 8.1.40 fnOS x86_64 原生版，由 cmbya/fnos-buildbot 自动构建。",
+          "updated_at": "2026-12-28T23:56:42Z",
           "service_port": "",
           "packages": {
             "x86": {
-              "download_url": "https://github.com/cmbya/FnDepot/releases/download/2026.12.28/CLIProxyAPI_8.1.39_fnOS_x86.fpk",
-              "sha256": "60a7825b2c3488c4f8e719bf8e43ec597bc35607bb10018ff711c01c58dd134a",
-              "size": 30347158,
-              "updated_at": "2026-12-27T18:52:02Z",
+              "download_url": "https://github.com/cmbya/FnDepot/releases/download/2026.12.29/CLIProxyAPI_8.1.40_fnOS_x86.fpk",
+              "sha256": "9d4f9b4f8afb6e2b9932a2860299cd73b76168e31759503fa25e6830a241ee56",
+              "size": 30396358,
+              "updated_at": "2026-12-28T23:56:42Z",
               "run_as": "package",
               "install_type": "",
               "is_docker": false,
@@ -108,16 +108,16 @@
       "is_docker": false,
       "service_port": "8770",
       "releases": {
-        "0.8.49": {
-          "changelog": "Ekko Studio 0.8.49：Actions 封装官方 npm 包，内置 Node 24，保留共享数据；尚未完成 fnOS 真机回归。",
-          "updated_at": "2026-12-24T19:58:48Z",
+        "0.8.50": {
+          "changelog": "Ekko Studio 0.8.50：Actions 封装官方 npm 包，内置 Node 24，保留共享数据；尚未完成 fnOS 真机回归。",
+          "updated_at": "2026-12-28T23:56:42Z",
           "service_port": "8770",
           "packages": {
             "x86": {
-              "download_url": "https://github.com/cmbya/FnDepot/releases/download/2026.12.25/Ekko-0.8.49-x86.fpk",
-              "sha256": "d8b10c9eb948beadb3c525e13f20fa6a488f5ff623244b7cf9d5a5d3bf248df9",
-              "size": 181705788,
-              "updated_at": "2026-12-24T19:58:48Z",
+              "download_url": "https://github.com/cmbya/FnDepot/releases/download/2026.12.29/Ekko-0.8.50-x86.fpk",
+              "sha256": "fb3af9335ac84691651dd556845998b47feebe950250ec0206f0ce723b72600c",
+              "size": 181689725,
+              "updated_at": "2026-12-28T23:56:42Z",
               "run_as": "package",
               "install_type": "",
               "is_docker": false,
