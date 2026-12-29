@@ -89,7 +89,7 @@
     },
     "Ekko": {
       "display_name": "Ekko Studio",
-      "desc": "多智能体统一工作台的 fnOS x86 原生版，内置 Node 24；Agent 按需安装。仅非商业用途，商业使用须另获上游许可。",
+      "desc": "多智能体统一工作台的 fnOS x86 原生版，内置 Node 24；Agent 按需安装。上游 Ekko Studio 自 0.8.49 起采用 MIT；第三方组件适用各自许可。",
       "platform": [
         "x86"
       ],
