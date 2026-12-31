@@ -32,7 +32,7 @@
   "Ekko": {
     "display_name": "Ekko Studio",
     "platform": "x86",
-    "version": "0.8.50",
+    "version": "0.8.51",
     "desc": "多智能体统一工作台的 fnOS x86 原生版，内置 Node 24；Agent 按需安装。上游 Ekko Studio 自 0.8.49 起采用 MIT；第三方组件适用各自许可。",
     "labels": "原生,系统工具,AI工具",
     "distributor": "cmbya",
@@ -40,9 +40,9 @@
     "bug_report_url": "https://github.com/cmbya/fnos-buildbot/issues",
     "install_type": "存储空间",
     "isdocker": "false",
-    "size": "173 MB",
-    "download_url": "https://github.com/cmbya/FnDepot/releases/download/2026.12.29/Ekko-0.8.50-x86.fpk",
-    "changelog": "Ekko Studio 0.8.50：Actions 封装官方 npm 包，内置 Node 24，保留共享数据；尚未完成 fnOS 真机回归。"
+    "size": "171 MB",
+    "download_url": "https://github.com/cmbya/FnDepot/releases/download/2027.01.01/Ekko-0.8.51-x86.fpk",
+    "changelog": "Ekko Studio 0.8.51：Actions 封装官方 npm 包，内置 Node 24，保留共享数据；尚未完成 fnOS 真机回归。"
   },
   "f2media": {
     "display_name": "F2Media",
@@ -62,7 +62,7 @@
   "litepan": {
     "display_name": "LitePan",
     "platform": "x86",
-    "version": "1.1.0",
+    "version": "1.1.1",
     "desc": "网盘管理、WebDAV、STRM 与媒体整理工具的 fnOS x86 原生版；Actions 从固定上游 tag 编译并内置程序。",
     "labels": "原生,系统工具,网盘",
     "distributor": "cmbya",
@@ -70,9 +70,9 @@
     "bug_report_url": "https://github.com/cmbya/FnDepot/issues",
     "install_type": "存储空间",
     "isdocker": "false",
-    "size": "17 MB",
-    "download_url": "https://github.com/cmbya/FnDepot/releases/download/2026.12.28/LitePan_1.1.0_fnOS_x86.fpk",
-    "changelog": "LitePan 1.1.0：Actions 固定 tag/SHA 源码构建，前后端内置；保留 litepan 标识与数据路径。尚未完成真实设备安装、升级和 FUSE 挂载回归测试。"
+    "size": "15 MB",
+    "download_url": "https://github.com/cmbya/FnDepot/releases/download/2027.01.01/LitePan_1.1.1_fnOS_x86.fpk",
+    "changelog": "LitePan 1.1.1：Actions 固定 tag/SHA 源码构建，前后端内置；保留 litepan 标识与数据路径。尚未完成真实设备安装、升级和 FUSE 挂载回归测试。"
   },
   "mediaflow": {
     "display_name": "MediaFlow",

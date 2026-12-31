@@ -108,16 +108,16 @@
       "is_docker": false,
       "service_port": "8770",
       "releases": {
-        "0.8.50": {
-          "changelog": "Ekko Studio 0.8.50：Actions 封装官方 npm 包，内置 Node 24，保留共享数据；尚未完成 fnOS 真机回归。",
-          "updated_at": "2026-12-28T23:56:42Z",
+        "0.8.51": {
+          "changelog": "Ekko Studio 0.8.51：Actions 封装官方 npm 包，内置 Node 24，保留共享数据；尚未完成 fnOS 真机回归。",
+          "updated_at": "2026-12-31T21:04:29Z",
           "service_port": "8770",
           "packages": {
             "x86": {
-              "download_url": "https://github.com/cmbya/FnDepot/releases/download/2026.12.29/Ekko-0.8.50-x86.fpk",
-              "sha256": "fb3af9335ac84691651dd556845998b47feebe950250ec0206f0ce723b72600c",
-              "size": 181689725,
-              "updated_at": "2026-12-28T23:56:42Z",
+              "download_url": "https://github.com/cmbya/FnDepot/releases/download/2027.01.01/Ekko-0.8.51-x86.fpk",
+              "sha256": "e0eaf503eba2f4d396da59a8cf1925b5caff6245e68e42f0eee0bced38119426",
+              "size": 179430551,
+              "updated_at": "2026-12-31T21:04:29Z",
               "run_as": "package",
               "install_type": "",
               "is_docker": false,
@@ -188,16 +188,16 @@
       "is_docker": false,
       "service_port": "5211",
       "releases": {
-        "1.1.0": {
-          "changelog": "LitePan 1.1.0：Actions 固定 tag/SHA 源码构建，前后端内置；保留 litepan 标识与数据路径。尚未完成真实设备安装、升级和 FUSE 挂载回归测试。",
-          "updated_at": "2026-12-27T18:52:02Z",
+        "1.1.1": {
+          "changelog": "LitePan 1.1.1：Actions 固定 tag/SHA 源码构建，前后端内置；保留 litepan 标识与数据路径。尚未完成真实设备安装、升级和 FUSE 挂载回归测试。",
+          "updated_at": "2026-12-31T21:04:29Z",
           "service_port": "5211",
           "packages": {
             "x86": {
-              "download_url": "https://github.com/cmbya/FnDepot/releases/download/2026.12.28/LitePan_1.1.0_fnOS_x86.fpk",
-              "sha256": "d2adfaf42f60e9d0d7ad3dce073c1b1f3f9641d09ab91d4c0cc7f4bb154916c8",
-              "size": 17516946,
-              "updated_at": "2026-12-27T18:52:02Z",
+              "download_url": "https://github.com/cmbya/FnDepot/releases/download/2027.01.01/LitePan_1.1.1_fnOS_x86.fpk",
+              "sha256": "99e108635002ecbada23870843c03104cb09a9540cc2607ab8284737a4e688b3",
+              "size": 15575222,
+              "updated_at": "2026-12-31T21:04:29Z",
               "run_as": "root",
               "install_type": "",
               "is_docker": false,
