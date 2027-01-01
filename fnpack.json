@@ -108,16 +108,16 @@
       "is_docker": false,
       "service_port": "8770",
       "releases": {
-        "0.8.51": {
-          "changelog": "Ekko Studio 0.8.51：Actions 封装官方 npm 包，内置 Node 24，保留共享数据；尚未完成 fnOS 真机回归。",
-          "updated_at": "2026-12-31T21:04:29Z",
+        "0.8.52": {
+          "changelog": "Ekko Studio 0.8.52：Actions 封装官方 npm 包，内置 Node 24，保留共享数据；尚未完成 fnOS 真机回归。",
+          "updated_at": "2027-01-01T21:29:04Z",
           "service_port": "8770",
           "packages": {
             "x86": {
-              "download_url": "https://github.com/cmbya/FnDepot/releases/download/2027.01.01/Ekko-0.8.51-x86.fpk",
-              "sha256": "e0eaf503eba2f4d396da59a8cf1925b5caff6245e68e42f0eee0bced38119426",
-              "size": 179430551,
-              "updated_at": "2026-12-31T21:04:29Z",
+              "download_url": "https://github.com/cmbya/FnDepot/releases/download/2027.01.02/Ekko-0.8.52-x86.fpk",
+              "sha256": "ce9c82c4b6d23ecbbf32dad91cec894f1bba88ad2ca7ceca343bf996d5e80c61",
+              "size": 179455906,
+              "updated_at": "2027-01-01T21:29:04Z",
               "run_as": "package",
               "install_type": "",
               "is_docker": false,
